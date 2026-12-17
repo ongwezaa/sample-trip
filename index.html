@@ -1,0 +1,60 @@
+<!doctype html><html lang="th"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chiang Mai Checklist</title><meta name="robots" content="noindex,nofollow"><style>*{box-sizing:border-box}body{font:15px system-ui,sans-serif;background:#f4f6f2;color:#20342b;margin:0}main{max-width:760px;margin:auto;padding:12px}h1{font-size:24px;margin:8px 0}nav{display:flex;gap:5px;position:sticky;top:0;background:#f4f6f2;padding:8px 0;z-index:2}button,select,a{font:inherit}button,select{border:1px solid #c9d4cc;border-radius:8px;background:white;padding:7px;color:inherit}nav button{flex:1}button.active{background:#285b43;color:white}article{background:white;border:1px solid #dce4dd;border-radius:12px;margin:7px 0;padding:10px}header{display:flex;align-items:center;gap:8px}header strong{flex:1}input[type=checkbox]{width:19px;height:19px;accent-color:#285b43}small{color:#53665a}.links{display:flex;gap:14px;flex-wrap:wrap;margin-top:8px}a{color:#285b43;text-decoration:none;font-weight:600}.note{margin:5px 0 0 27px}.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center}label{display:inline-flex;align-items:center;gap:4px}[hidden]{display:none!important}h2{scroll-margin-top:55px}</style><main><h1>เชียงใหม่ 24–28 ธ.ค. 2569</h1><small>Family trip · เดินน้อย เน้นวิว · ออกจากบ้านตี 3</small><div id="interactive" hidden><nav id="tabs"></nav><h2 id="route"></h2><p id="hotel"></p><div class="controls"><label><input type="checkbox" id="auto" checked>Auto Sort</label><label><input type="checkbox" id="only">ที่เลือก</label><label><input type="checkbox" id="move">ย้ายวัน</label><span id="count"></span></div><section id="list"></section><p><button id="copy">คัดลอกแผนที่เลือก</button> <button id="reset">คืนค่าเริ่มต้น</button></p></div><div id="fallback"><p>กรุณาเปิด JavaScript เพื่อใช้งาน Checklist</p></div><small>ระยะเดินเป็นค่าประมาณ ลิงก์เป็นการค้นหาชื่อสถานที่ ไม่ใช่พิกัดที่ตรวจสอบแล้ว รูปเปิดผ่าน Google Images ไม่ใช่แกลเลอรีในเว็บ</small></main><script>
+const raw=`24|น้ำตกแม่ยะ|บ่าย|จอมทอง|600 ม./เที่ยว|0
+24|น้ำตกแม่กลาง|บ่าย|อินทนนท์|100–200 ม.|0
+24|น้ำตกวชิรธาร|บ่าย|อินทนนท์|50–100 ม.|1
+24|น้ำตกสิริธาร|บ่าย|อินทนนท์|100 ม. มีบันได|1
+24|บ้านแม่กลางหลวง|บ่าย|อินทนนท์|จอดใกล้จุดชมวิว|1
+24|At Home Pizza|เที่ยง|อินทนนท์|จอดใกล้ร้าน|1
+24|KM31 Coffee|บ่าย|อินทนนท์|จอดใกล้ร้าน|1
+24|สถานีเกษตรหลวง|บ่าย|อินทนนท์|200–500 ม. สวนดอกไม้|1|สถานีเกษตรหลวงอินทนนท์
+24|บ้านขุนกลาง|บ่าย|อินทนนท์|ชมจากรถได้|1
+24|In Love Farm|บ่าย|อินทนนท์|เช็กทางและวันเปิด|0
+24|บ้านผาหมอน|บ่าย|อินทนนท์|จอดชมวิวบางจุด ทางแคบ|0
+24|ผาดอกเสี้ยว|บ่าย|อินทนนท์|เดินป่า 2–3 กม.|0
+24|น้ำตกแม่เตี๊ยะ|บ่าย|จอมทอง|ทางเข้าลึก เช็กจุดจอด|0
+25|จุดชมวิว กม.41–42|เช้า|อินทนนท์|จอดใกล้จุดชมทะเลหมอก|1|กิ่วแม่ปาน
+25|ยอดดอยอินทนนท์ + อ่างกาหลวง|เช้า|อินทนนท์|ยอดดอย 100–200 ม. อ่างกา 360 ม. มีบันได|1|ยอดดอยอินทนนท์
+25|พระมหาธาตุคู่|เช้า|อินทนนท์|200–500 ม. มีบันได|1|พระมหาธาตุดอยอินทนนท์
+25|กิ่วแม่ปาน|เช้า|อินทนนท์|เดินป่า 3 กม.|0
+25|ขุนวาง / สวนลุงเปา|เช้า|แม่วาง|200–500 ม. เช็กดอกไม้|0|ขุนวาง
+25|ป่าบงเปียง|เช้า|แม่แจ่ม|จอดชมวิวบางจุด ทางรถยาก|0
+25|วัดต้นเกว๋น|เที่ยง|หางดง|50–100 ม. พื้นราบ|1
+25|ถนนชมวิว 107|บ่าย|เชียงดาว|ชมจากรถ|1|เชียงดาว
+25|สะพานครูบา ม่วงฆ้อง|บ่าย|เชียงดาว|จอดใกล้สะพาน วิวแม่น้ำ|1|สะพานครูบา
+25|เนินสูงวิวสวย|บ่าย|เชียงดาว|เช็กพิกัดและจุดจอด|0|เชียงดาว
+26|มุมลับบ้านทุ่งละคร|เช้า|เชียงดาว|วิวภูเขา เช็กจุดจอด|1|บ้านทุ่งละคร
+26|วิวหลังวัดดับภัย|เช้า|เชียงดาว|เช็กพิกัดและจุดจอด|1|วัดดับภัยเชียงดาว
+26|บ้านหัวทุ่ง|เช้า|เชียงดาว|ชมจากรถบางจุด|1
+26|โป่งน้ำร้อนยางปู่โต๊ะ|เช้า|เชียงดาว|50–100 ม. แช่เท้า|1
+26|ถ้ำเชียงดาว|เช้า|เชียงดาว|100–200 ม. ชมด้านนอก|0
+26|อ่างเก็บน้ำแม่ข้อน|เช้า|เชียงดาว|เช็กทางและจุดจอด|0
+26|บ้านนาเลาใหม่|เช้า|เชียงดาว|จอดใกล้ที่พัก ทางรถชัน|0
+26|บ้านป่าโหล|เช้า|เชียงดาว|ไม่ทราบ ทางรถยาก|0
+26|สันป่าเกี๊ยะ|เช้า|เชียงดาว|จอดใกล้วิว ควรใช้ 4WD|0
+26|สวนสนแม่แตง|บ่าย|แม่แตง|20–100 ม. พื้นราบ|1
+26|เขื่อนแม่งัด|บ่าย|แม่แตง|50–100 ม. ชมจากฝั่ง|1
+26|วัดบ้านเด่น|บ่าย|แม่แตง|200–500 ม. พื้นที่กว้าง|1
+27|อ่างเก็บน้ำห้วยน้ำดัง|เช้า|ไม่ยืนยัน|เช็กพิกัดก่อน|0|ห้วยน้ำดัง
+27|ดอยม่อนเงาะ|เช้า|แม่แตง|300 ม. ขึ้นเนิน ทางรถชัน|0
+27|บ้านห้วยกุ๊บกั๊บ|เช้า|แม่แตง|ขึ้นกับจุดส่งรถชุมชน|0|ห้วยกุ๊บกั๊บ
+27|น้ำตกบัวตอง|เช้า|แม่แตง|100–300 ม. บันได ทางลื่น|0
+27|เขื่อนแม่กวง|เช้า|ดอยสะเก็ด|จอดชมวิวบางจุด|1
+27|บ้านปางไฮ|เที่ยง|ดอยสะเก็ด|จอดใกล้คาเฟ่บางร้าน|1
+27|บ้านแม่ลาย|บ่าย|แม่ออน|จอดใกล้ร้าน บางร้านมีบันได|1
+28|หมู่บ้านแม่กำปอง|เช้า|แม่กำปอง|200–800 ม. ทางลาดชัน|1|แม่กำปอง
+28|ชมนกชมไม้|เช้า|แม่กำปอง|รถชุมชนส่งใกล้ร้าน|1
+28|กิ่วฝิ่น|เช้า|แม่กำปอง|200–300 ม. ขึ้นเนิน|0
+28|วัดคันธาพฤกษา|เช้า|แม่กำปอง|50–100 ม. ทางลาด|0|วัดแม่กำปอง
+28|น้ำตกแม่กำปอง|เช้า|แม่กำปอง|100–200 ม. มีบันได|0
+28|น้ำพุร้อนสันกำแพง|เที่ยง|แม่ออน|100–300 ม. แช่เท้า|0
+28|อ่างเก็บน้ำห้วยลาน|บ่าย|สันกำแพง|จอดชมวิวบางจุด|1
+28|วัดอุโมงค์|บ่าย|ตัวเมือง|200–400 ม. บางจุดมีบันได|1
+28|บ้านข้างวัด|บ่าย|ตัวเมือง|100–200 ม. เดินเล่น|1
+28|วัดพระสิงห์|บ่าย|ตัวเมือง|50–200 ม. พื้นราบ|0
+28|วัดเจดีย์หลวง|บ่าย|ตัวเมือง|100–200 ม.|0
+28|อ่างแก้ว มช.|เย็น|ตัวเมือง|100–300 ม. วิวภูเขา|1|อ่างแก้วมช
+28|คลองแม่ข่า|เย็น|ตัวเมือง|300–800 ม. เลียบคลอง|0
+28|จริงใจมาร์เก็ต|เช้า|ตัวเมือง|200–500 ม. เช็กวันเปิด|0
+28|ประตูท่าแพ|เย็น|ตัวเมือง|50–100 ม. จากจุดส่ง|0
+28|ไนท์บาซาร์|เย็น|ตัวเมือง|300–800 ม. เดินตลาด|0|ไนท์บาซาร์เชียงใหม่`;
+const initial=()=>raw.split('\n').map((s,i)=>{let [day,name,time,zone,note,on,tag]=s.split('|');return {i,day,name,time,zone,note,on:on==='1',tag:tag||name.replace(/\s/g,'')}});let data=initial();try{let s=JSON.parse(localStorage.getItem('cm-trip-v1'));if(Array.isArray(s)&&s.length===58)data=s}catch{}let day='24';const days=['24','25','26','27','28'],times=['เช้า','เที่ยง','บ่าย','เย็น'],routes=['บ้าน → อินทนนท์','อินทนนท์ → เชียงดาว','เชียงดาว → แม่แตง','แม่แตง → แม่กำปอง','แม่กำปอง → ตัวเมือง'],hotels=['The Caravan','คณาใจ','ธรรมดา โฮมสเตย์ บ้านโอบล้อม','อาบป่า Home & Cafe','ยังไม่ระบุ'];const $=id=>document.getElementById(id), enc=encodeURIComponent;function save(){try{localStorage.setItem('cm-trip-v1',JSON.stringify(data))}catch{}render()}function render(){let k=days.indexOf(day);$('tabs').innerHTML=days.map(d=>`<button class="${d===day?'active':''}" onclick="day='${d}';render()">${d} ธ.ค.</button>`).join('');$('route').textContent=routes[k];$('hotel').textContent='พัก: '+hotels[k];$('count').textContent=data.filter(x=>x.on).length+'/'+data.length;let rows=data.filter(x=>x.day===day&&(!$('only').checked||x.on)).sort((a,b)=>($('auto').checked?b.on-a.on:0)||times.indexOf(a.time)-times.indexOf(b.time)||a.i-b.i);$('list').innerHTML=rows.map(x=>{let q=enc(x.name+' '+x.zone+' เชียงใหม่');return `<article><header><input aria-label="เลือก ${x.name}" type="checkbox" ${x.on?'checked':''} onchange="data[${x.i}].on=this.checked;save()"><strong>${x.name}</strong><select aria-label="เวลา" onchange="data[${x.i}].time=this.value;save()">${times.map(t=>`<option ${t===x.time?'selected':''}>${t}</option>`).join('')}</select></header><div class="note"><small>${x.zone} · ${x.note}</small><div class="links"><a target="_blank" rel="noopener" href="https://www.google.com/search?tbm=isch&q=${q}">▧ รูปรีวิว</a><a target="_blank" rel="noopener" href="https://www.tiktok.com/tag/${enc(x.tag)}">♪ TikTok</a><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${q}">📍 Map</a>${$('move').checked?`<select aria-label="ย้ายวัน" onchange="data[${x.i}].day=this.value;save()">${days.map(d=>`<option value="${d}" ${d===x.day?'selected':''}>${d} ธ.ค.</option>`).join('')}</select>`:''}</div></div></article>`}).join('')||'<p>ไม่มีสถานที่ในรายการ</p>'}['auto','only','move'].forEach(id=>$(id).onchange=render);$('reset').onclick=()=>{if(confirm('คืนค่า Checklist เริ่มต้น?')){data=initial();save()}};$('copy').onclick=async()=>{let s=days.map((d,k)=>d+' ธ.ค. '+routes[k]+'\n'+data.filter(x=>x.day===d&&x.on).sort((a,b)=>times.indexOf(a.time)-times.indexOf(b.time)).map(x=>'- '+x.time+' '+x.name+' | '+x.note).join('\n')+'\nพัก: '+hotels[k]).join('\n\n');try{await navigator.clipboard.writeText(s);alert('คัดลอกแล้ว')}catch{prompt('คัดลอกแผน',s)}};render();document.getElementById("interactive").hidden=false;document.getElementById("fallback").hidden=true;</script></html>
